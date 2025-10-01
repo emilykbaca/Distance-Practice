@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35222.181
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Distance Practice", "Distance Practice.csproj", "{179823C3-EF10-44F9-B888-BD4D6C76708D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{179823C3-EF10-44F9-B888-BD4D6C76708D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{179823C3-EF10-44F9-B888-BD4D6C76708D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{179823C3-EF10-44F9-B888-BD4D6C76708D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{179823C3-EF10-44F9-B888-BD4D6C76708D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BEDD8219-E607-48E0-B1AE-90AC8A28C665}
+	EndGlobalSection
+EndGlobal
